@@ -16,4 +16,4 @@ Nyelv: dokumentáció, commitüzenet magyarul; a játék felülete magyar és an
 Közös skillek: `csapat-munkarend`, `folytatas`. Az állapot: `docs/ALLAPOT.md`; nincs `docs/TASKS.md`, a projekt kész.
 Döntések: `docs/decisions.md` – munka előtt olvasd; F-sorral ellentétes lépés csak kérdés után.
 
-Munkarend-frissítések: F1–F20-ig alkalmazva (2026-12-18; nem vonatkozik: F2 nincs fő ágens-specifikus szabály, F3, F4 (tools-lista), F6, F11 nincs ágensfájl, F5 csak a .gitignore-sor, F13, F15 nincs aktív fázis, F19–F20 nincs üzenőfal, egy gép; opcionális, nem kell: F7–F10, F12, F14, F16, F17)
+Munkarend-frissítések: F1–F21-ig alkalmazva (2026-12-18; F21: a TASKS.md 25 KB alatt; nem vonatkozik: F2 nincs fő ágens-specifikus szabály, F3, F4 (tools-lista), F6, F11 nincs ágensfájl, F5 csak a .gitignore-sor, F13, F15 nincs aktív fázis, F19–F20 nincs üzenőfal, egy gép; opcionális, nem kell: F7–F10, F12, F14, F16, F17)
