@@ -1,5 +1,5 @@
 # Babylon 5 – Defend The Station – állapot
-Frissítve: 2026-12-16 · A · DragonForce (kezdő változat, git és TASKS alapján)
+Frissítve: 2026-12-16 · A (kezdő változat, git és TASKS alapján)
 Körökre osztott, űrcsatás védekezős játék a Babylon 5 világában: a felhasználó régi egyetemi programjának böngészőben, telefonon és offline is futó újragondolása.
 
 ## Hol tartunk
